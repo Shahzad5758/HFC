@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HFC Khanpur | Premium Fast Food</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <nav class="navbar" id="navbar">
+            <div class="logo">HFC KHANPUR</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#specials">Specials</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#admin" class="admin-link">Add Item</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Bento Grid Wrapper -->
+    <main class="bento-grid-container">
+        <!-- About Section -->
+        <section id="about" class="section bento-card">
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="badge">Premium Quality</h2>
+                    <h3>Taste That Hits Different</h3>
+                    <p>HFC Khanpur brings you the finest selection of crisp broast and juicy burgers. We prioritize hygiene, premium ingredients, and the authentic taste you crave.</p>
+                    <div class="quote">
+                        <span>Our Secret</span>
+                        <p>"Original Spices, Fresh Chicken Daily."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="section bento-card">
+            <div class="container">
+                <div class="menu-header">
+                    <h2 class="section-title">Live Menu</h2>
+                    <div class="menu-tabs">
+                        <button class="tab-btn active" data-category="All">All</button>
+                        <button class="tab-btn" data-category="Burgers">Burgers</button>
+                        <button class="tab-btn" data-category="Chicken">Chicken</button>
+                        <button class="tab-btn" data-category="Fries">Fries</button>
+                        <button class="tab-btn" data-category="Deals">Deals</button>
+                    </div>
+                </div>
+
+                <div class="menu-grid" id="menu-grid">
+                    <div class="menu-item" data-category="Burgers">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=300" alt="Zinger" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Zinger Burger</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Burgers">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=300" alt="Heavy Zinger" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Heavy Zinger</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Burgers">
+                        <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?q=80&w=300" alt="Boomer Burger" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Boomer Burger</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Chicken">
+                        <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?q=80&w=300" alt="1 Pc Chicken" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>1 Pc. Chicken</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Chicken">
+                        <img src="https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=300" alt="10 Pcs Chicken" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>10 Pcs. Chicken</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Fries">
+                        <img src="https://images.unsplash.com/photo-1573082818143-221683d30ec3?q=80&w=300" alt="Fries Reg" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Fries Reg.</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Deals">
+                        <img src="https://images.unsplash.com/photo-1512152272829-e3139592d56f?q=80&w=300" alt="Deal 34" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Deal No. 34</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Deals">
+                        <img src="https://images.unsplash.com/photo-1606755962773-9e2173d4a13a?q=80&w=300" alt="Deal 36" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Deal No. 36</h4>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="Chicken">
+                        <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=300" alt="Shawarma" referrerPolicy="no-referrer">
+                        <div class="menu-info">
+                            <h4>Shawarma</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Section (Hidden by default) -->
+        <section id="admin" class="section bento-card admin-section" style="display: none;">
+            <div class="container">
+                <div class="admin-form-container">
+                    <h3>Admin Panel</h3>
+                    <form id="add-item-form">
+                        <div class="form-group">
+                            <label for="item-name">Item Name</label>
+                            <input type="text" id="item-name" required placeholder="e.g. Patty Burger">
+                        </div>
+                        <div class="form-group">
+                            <label for="item-category">Category</label>
+                            <select id="item-category" required>
+                                <option value="Burgers">Burgers</option>
+                                <option value="Chicken">Chicken</option>
+                                <option value="Fries">Fries</option>
+                                <option value="Deals">Deals</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn" id="add-btn">Add to Menu</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specials & Gallery Mixed -->
+        <section id="specials" class="section bento-card dark-card">
+            <div class="container grid-split">
+                <div class="specials-text">
+                    <h2 class="badge">Specials</h2>
+                    <h3>Heavy Zinger</h3>
+                    <p>Our signature heavy zinger burger. Big taste, big crunch.</p>
+                </div>
+                <div class="gallery-mini" id="gallery">
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=300" alt="Food 1" referrerPolicy="no-referrer">
+                    <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?q=80&w=300" alt="Food 2" referrerPolicy="no-referrer">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=300" alt="Food 3" referrerPolicy="no-referrer">
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="section bento-card">
+            <div class="container">
+                <div class="star-rating">★★★★★</div>
+                <div class="reviews-container">
+                    <div class="review-card active">
+                        <p>"Best fast food in Khanpur. The broast is incredibly juicy and the skin is perfectly crispy every time!"</p>
+                        <div class="reviewer">— Ahmed Raza</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bento-card red-card">
+            <div class="container">
+                <h2 class="badge">Contact Us</h2>
+                <p class="address-main">Bypass Road, Khanpur</p>
+                <div class="phones">
+                    <p>0334-5955255</p>
+                    <p>0322-5955255</p>
+                </div>
+                <a href="https://www.facebook.com/HFCkhanpur1/" target="_blank" class="fb-btn">Visit Our Facebook</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer with Admin Toggle -->
+    <footer class="subtle-footer">
+        <div class="container">
+            <p>&copy; 2024 HFC Khanpur. <span id="admin-trigger">Management</span></p>
+        </div>
+    </footer>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 HFC Khanpur. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/00923345955255" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
